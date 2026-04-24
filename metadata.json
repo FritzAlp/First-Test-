@@ -1,0 +1,39 @@
+{
+  "dataset_name": "Indoor Temperature and Humidity Readings",
+  "description": "This dataset contains simulated indoor temperature and humidity measurements collected over a short period of time. It can be used to analyze basic room climate patterns.",
+  "collection_date": "2026-04-24",
+  "collection_period": {
+    "start_time": "2026-04-24T10:00:00",
+    "end_time": "2026-04-24T10:04:50"
+  },
+  "sensor_type": "DHT22 Temperature and Humidity Sensor",
+  "location": {
+    "building": "University Building",
+    "room": "Room A",
+    "environment": "Indoor"
+  },
+  "sampling_rate": "1 sample every 10 seconds",
+  "units": {
+    "temperature_celsius": "°C",
+    "humidity_percent": "%"
+  },
+  "file_format": "csv",
+  "data_file": "indoor_temperature_humidity.csv",
+  "license": "CC BY-NC 4.0",
+  "contributors": [
+    "Fritz"
+  ],
+  "possible_use_cases": [
+    "Analyze indoor climate development over time",
+    "Detect unusual temperature or humidity changes",
+    "Train a simple model to predict room temperature"
+  ],
+  "limitations": [
+    "The dataset is simulated and not collected from a real sensor",
+    "The data only covers a short time period",
+    "The measurements represent only one indoor location"
+  ],
+  "notes": "The metadata file should be stored in the same folder as the dataset."
+}
+
+
